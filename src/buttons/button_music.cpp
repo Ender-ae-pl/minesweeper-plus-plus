@@ -1,4 +1,4 @@
-#include "button_music.hpp"
+#include "buttons/button_music.hpp"
 
 Button_music::Button_music(const char *imagePath, float scale, bool doCenter, Vector2 offset, AllMusic *allmusicptr, Color rectArowndClolor)
 : Button(imagePath, scale, doCenter, offset)

@@ -3,11 +3,8 @@
 #include <raylib.h>
 #include <vector>
 
-#include "board.hpp"
-#include "button.hpp"
-#include "button_music.hpp"
-#include "button_writting.hpp"
-#include "button_rect.hpp"
+#include "AllButtons.hpp"
+#include "AllBoards.hpp"
 
 class Game;
 

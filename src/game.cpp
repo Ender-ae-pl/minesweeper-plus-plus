@@ -1,8 +1,7 @@
 #include <iostream>
 
+#include "AllBoards.hpp"
 #include "game.hpp"
-#include "board.hpp"
-#include "tile.hpp"
 #include "Random.hpp"
 
 Game::Game(AllMusic* allmusicptr)
