@@ -1,7 +1,6 @@
 #include "menu.hpp"
-#include "board.hpp"
-#include "ui.hpp"
-#include "AllMusic.hpp"
+#include "library-managment/AllMusics.hpp"
+#include "library-managment/AllBoards.hpp"
 
 class Game
 {
@@ -10,7 +9,6 @@ class Game
     AllMusic* allmusicptr;
     Sound explosion;
     Board* boardptr; 
-    //Ui ui;
     bool gameStarted;
 
     

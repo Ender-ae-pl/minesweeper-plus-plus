@@ -2,8 +2,8 @@
 #include <iostream>
 #include <map>
 
+#include "library-managment/AllMusics.hpp"
 #include "game.hpp"
-#include "AllMusic.hpp"
 
 Color backgroundColor = GRAY;
 const int screenWidth = 1000;
