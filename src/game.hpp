@@ -1,6 +1,6 @@
 #include "menu.hpp"
-#include "AllMusics.hpp"
-#include "AllBoards.hpp"
+#include "library-managment/AllMusics.hpp"
+#include "library-managment/AllBoards.hpp"
 
 class Game
 {

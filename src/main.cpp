@@ -2,7 +2,7 @@
 #include <iostream>
 #include <map>
 
-#include "AllMusics.hpp"
+#include "library-managment/AllMusics.hpp"
 #include "game.hpp"
 
 Color backgroundColor = GRAY;
