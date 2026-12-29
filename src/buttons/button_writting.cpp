@@ -1,7 +1,7 @@
 #include <iostream>
 #include <raylib.h>
 
-#include "button_writting.hpp"
+#include "buttons/button_writting.hpp"
 
 Button_writting::Button_writting(float width, float height, bool doCenter, Vector2 offset, Color rectColor, bool onlyNumbers, int textSize, Color textColor, std::string textUp)
 :Button_rect("", width, height, doCenter, offset, rectColor, textSize, textColor)

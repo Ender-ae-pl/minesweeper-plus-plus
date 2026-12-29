@@ -2,7 +2,7 @@
 #include <raylib.h>
 #include <raymath.h>
 
-#include "button_rect.hpp"
+#include "buttons/button_rect.hpp"
 
 Button_rect::Button_rect(std::string text, float width, float height, bool doCenter, Vector2 offset, Color rectColor, int textSize, Color textColor)
 {

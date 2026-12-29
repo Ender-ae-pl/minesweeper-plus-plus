@@ -6,7 +6,7 @@
 #include <functional>
 
 class Game;
-#include "tile.hpp"
+#include "boards/tile.hpp"
 
 using namespace std;
 

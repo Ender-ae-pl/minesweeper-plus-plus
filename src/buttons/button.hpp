@@ -2,7 +2,7 @@
 #include <raylib.h>
 #include <vector>
 
-#include "AllMusic.hpp"
+#include "music/AllMusic.hpp"
 
 class Button
 {

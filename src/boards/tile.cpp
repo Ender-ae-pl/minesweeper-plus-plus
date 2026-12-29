@@ -3,8 +3,8 @@
 #include <vector>
 #include <map>
 
-#include "board.hpp"
-#include "tile.hpp"
+#include "boards/board.hpp"
+#include "boards/tile.hpp"
 #include "game.hpp"
 
 tile::tile(int posx, int posy){

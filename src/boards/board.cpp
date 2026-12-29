@@ -4,9 +4,9 @@
 #include <map>
 #include <functional>
 
-#include "board.hpp"
+#include "boards/board.hpp"
+#include "boards/tile.hpp"
 #include "Random.hpp"
-#include "tile.hpp"
 #include "game.hpp"
 
 using namespace std;

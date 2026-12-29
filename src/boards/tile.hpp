@@ -6,7 +6,7 @@
 
 class Board;
 class Game;
-#include "board.hpp"
+#include "boards/board.hpp"
 
 
 class tile {
